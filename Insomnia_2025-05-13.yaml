@@ -1,0 +1,351 @@
+type: collection.insomnia.rest/5.0
+name: Inclusao
+meta:
+  id: wrk_49fbdece57c3446e938532b9796f4c9e
+  created: 1747093863955
+  modified: 1747093863955
+collection:
+  - url: http://localhost:8080/colaboradores
+    name: POST /colaboradores
+    meta:
+      id: req_65a34f1dfb9d47d0bcbd8dcc42e477b9
+      created: 1747093991725
+      modified: 1747170307426
+      isPrivate: false
+      sortKey: -1747099517448
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "id": 4,
+          "nome": "João Pereira",
+          "genero": "Masculino",
+          "etnia": "Negra",
+          "pcd": false,
+          "departamento": "Vendas",
+          "dataAdmissao": "2023-05-30"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/colaboradores
+    name: Listar/colaboradores
+    meta:
+      id: req_7d0cdedf321a4ad9bce596bc6aa3dd54
+      created: 1747099074330
+      modified: 1747173407486
+      isPrivate: false
+      sortKey: -1747099517404.25
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/colaboradores/1
+    name: Buscar por ID/colaboradores
+    meta:
+      id: req_508d0853bc0d470287f8db0c14eaf761
+      created: 1747099238308
+      modified: 1747173409925
+      isPrivate: false
+      sortKey: -1747099517401.125
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/treinamentos/6
+    name: delete/treinamento
+    meta:
+      id: req_8eb712a1003e4a18a516a04aa6e88d29
+      created: 1747099285159
+      modified: 1747170333830
+      isPrivate: false
+      sortKey: -1747099296926.8125
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/treinamentos
+    name: Criar Treinamento
+    meta:
+      id: req_8e8cec549cda4171b6743d0bcaecc8c9
+      created: 1747099441835
+      modified: 1747170310485
+      isPrivate: false
+      sortKey: -1747099517398
+    method: POST
+    body:
+      mimeType: application/json
+      text: >+
+        {
+          "titulo": "Comunicação Eficaz para Equipes Diversas",
+          "descricao": "Workshop sobre como adaptar a comunicação para equipes de diferentes perfis e culturas",
+          "data": "2025-06-15",
+          "colaborador": {
+            "id": 7
+          }
+        }
+
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/colaboradores/4
+    name: delete/colaboradores
+    meta:
+      id: req_f5408d78e7014c169c74bf32e2700503
+      created: 1747169132838
+      modified: 1747173405102
+      isPrivate: false
+      sortKey: -1747099517410.5
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/colaboradores/5
+    name: atualizar/colaboradores
+    meta:
+      id: req_2b01c61435194ba1886276e70659036d
+      created: 1747169614415
+      modified: 1747173402728
+      isPrivate: false
+      sortKey: -1747099517423
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "id": 15,
+          "nome": "Fernanda da silva",
+          "genero": "Feminino",
+          "etnia": "Branca",
+          "pcd": false,
+          "departamento": "RH",
+          "dataAdmissao": "2024-03-15"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/treinamento/9
+    name: atualizar/Treinamento
+    meta:
+      id: req_d6acc466ede94937946ee8b8848beb21
+      created: 1747169762167
+      modified: 1747173368843
+      isPrivate: false
+      sortKey: -1747099292219.6875
+    method: PUT
+    body:
+      mimeType: application/json
+      text: >
+        {
+          "titulo": "Comunicação Eficaz para Equipes Diversas",
+          "descricao": "Workshop sobre como adaptar a comunicação para equipes de diferentes perfis e culturas",
+          "data": "2025-09-15",
+          "colaborador": {
+            "id": 7,
+            "nome": "Carlos Silva",
+            "genero": "Masculino",
+            "etnia": "Branca",
+            "pcd": true,
+            "departamento": "TI",
+            "dataAdmissao": "2023-11-01"
+          }
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/treinamentos
+    name: Listar/treinamentos
+    meta:
+      id: req_96b35d7c1e064709a8ea1482260e84fb
+      created: 1747170000191
+      modified: 1747170314585
+      isPrivate: false
+      sortKey: -1747099517360.5
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/treinamentos/7
+    name: Buscar por ID/treinamentos
+    meta:
+      id: req_9b4a71e62ac54936a54fa55a7763b965
+      created: 1747170031130
+      modified: 1747170316989
+      isPrivate: false
+      sortKey: -1747099322816
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.0.2
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: admin
+      password: "1234"
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_637c7cf8e97826196552a1d31948446b3252448e
+    created: 1747093863957
+    modified: 1747171686853
+  cookies:
+    - key: JSESSIONID
+      value: C8597787DD4B0C540A1CC389EDC9D6F1
+      domain: localhost
+      path: /
+      httpOnly: true
+      hostOnly: true
+      creation: 2025-05-13T20:39:10.091Z
+      lastAccessed: 2025-05-13T21:28:06.853Z
+      id: a46a1849-00cc-4f48-8be1-920dfd181ba6
+environments:
+  name: Base Environment
+  meta:
+    id: env_637c7cf8e97826196552a1d31948446b3252448e
+    created: 1747093863956
+    modified: 1747093863956
+    isPrivate: false
